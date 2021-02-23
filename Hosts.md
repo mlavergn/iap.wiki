@@ -1,5 +1,25 @@
 # Hosts
 
+## Apple Firewall Hosts
+
+[Use Apple products on enterprise networks](https://support.apple.com/en-us/HT210060)
+
+## Apple IAP
+
+```text
+Note: All 443 except for first entry which supports 80
+
+*.itunes.apple.com
+*.apps.apple.com
+*.mzstatic.com
+```
+
+## Apple Http-over-DNS
+
+```text
+doh.dns.apple.com
+```
+
 ## Apple software update hosts
 
 ```text
